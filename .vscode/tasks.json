@@ -1,0 +1,11 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Lint all YAML",
+      "type": "shell",
+      "command": "yamllint .",
+      "problemMatcher": []
+    }
+  ]
+}
